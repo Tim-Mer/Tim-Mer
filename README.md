@@ -1,4 +1,6 @@
-## Hi there 👋
+<p align="left">
+  <img src="https://api.boot.dev/v1/users/public/b1b050ca-eee3-4f83-b0ba-081e5496972c/thumbnail" >
+</p>
 
 <!--
 **Tim-Mer/Tim-Mer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
